@@ -29,6 +29,7 @@ public static final int STOP_SERVICE            = 116;
 ```
 
 [Android 31(12.0)的ActivityThread的消息类型](http://aospxref.com/android-12.0.0_r3/xref/frameworks/base/core/java/android/app/ActivityThread.java)
+
 ```java
  class H extends Handler {
         public static final int BIND_APPLICATION        = 110;
